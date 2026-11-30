@@ -1,0 +1,2 @@
+[console_scripts]
+simulator_as_qemu = simulator_as_qemu:main

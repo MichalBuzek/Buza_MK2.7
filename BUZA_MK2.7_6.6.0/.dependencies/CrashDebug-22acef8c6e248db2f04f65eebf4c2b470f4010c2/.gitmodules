@@ -1,0 +1,6 @@
+[submodule "mri"]
+	path = mri
+	url = https://github.com/adamgreen/mri.git
+[submodule "CrashCatcher"]
+	path = CrashCatcher
+	url = https://github.com/adamgreen/CrashCatcher.git
