@@ -16,7 +16,7 @@ Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze
 - Od Kernyho (6.6.0): ikony hlavního menu, logo BUZA MK2.7, Pepa, experimentální menu v Nastavení → Hardware (kroky/směry/proudy X Y Z E, délka Z), žádný BSOD při prázdném OTP (bez sériového čísla)
 - Přepínač **Ignore Calibration** (Nastavení → Hardware, defaultně vypnutý) – bez průvodce kalibrací a varování o neprovedeném selftestu
 - Hlavička domovské obrazovky „BUZA MK2.7“ místo „PRUSA MINI“
-- ROT90: rozvržení všech hlavních obrazovek na šířku, kontrola displeje přijímá MADCTL readback otočeného panelu (měřeno přes ST-Link) – nebliká
+- ROT90: rozvržení všech hlavních obrazovek na šířku, kontrola displeje přijímá MADCTL readback otočeného panelu (měřeno přes ST-Link) – nebliká; klávesnice 6×3, celé názvy souborů a položek Sensor Info
 
 ## Build
 ```
