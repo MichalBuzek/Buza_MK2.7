@@ -1,7 +1,7 @@
 From c827c87dc2bd3ec71f48278332323931c4a0d880 Mon Sep 17 00:00:00 2001
 From: Michal <buzek@techie.com>
 Date: Tue, 1 Dec 2026 11:23:33 +0100
-Subject: [PATCH 07/14] rot90: filament load/unload screen layout (text
+Subject: [PATCH 07/15] rot90: filament load/unload screen layout (text
  overlapped % and filament name)
 
 ---

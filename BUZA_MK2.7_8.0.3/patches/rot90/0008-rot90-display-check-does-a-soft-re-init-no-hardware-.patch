@@ -1,7 +1,7 @@
 From b0ad8c85be57cdffc70881af0038f10c199972cd Mon Sep 17 00:00:00 2001
 From: Michal <buzek@techie.com>
 Date: Tue, 1 Dec 2026 11:39:51 +0100
-Subject: [PATCH 08/14] rot90: display check does a soft re-init (no hardware
+Subject: [PATCH 08/15] rot90: display check does a soft re-init (no hardware
  reset -> no white flash)
 
 ---

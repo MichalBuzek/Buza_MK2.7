@@ -1,10 +1,11 @@
 # Buza MK2.7 – firmware 8.0.3
 
-Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze hlásí `8.0.3+17111` (stejné číslo jako oficiální, kvůli Prusa Connect).
+Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze: `8.0.3+17111.buzaR1-400` = oficiální Prusa verze + číslo Prusa buildu, za tím naše označení:
+`buza` = displej na výšku, `buzaR` = na šířku (rot90), číslo = naše verze, `-200`/`-400` = X/Y motory.
 
 ## Soubory
-- `BUZA_MK27_8.0.3_200STEP.bbf` / `_400STEP.bbf` – displej na výšku, X/Y motory 1,8° / 0,9°
-- `BUZA_MK27_8.0.3_ROT90_200STEP_EXPERIMENTAL.bbf` / `_400STEP_` – displej na šířku (320×240), experimentální
+- `BUZA_MK27_8.0.3_buza1-200.bbf` / `buza1-400.bbf` – displej na výšku, X/Y motory 1,8° / 0,9°
+- `BUZA_MK27_8.0.3_buzaR1-200.bbf` / `buzaR1-400.bbf` – displej na šířku (320×240), experimentální
 - `Configuration_MINI.h`, `Configuration_MINI_adv.h` – konfigurace Marlinu
 - `patches/portrait/` – změny proti čistému Prusa v8.0.3
 - `patches/rot90/` – displej na šířku, aplikuje se navíc na portrait
@@ -23,7 +24,7 @@ Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze
 git clone --depth 1 --branch v8.0.3 https://github.com/prusa3d/Prusa-Firmware-Buddy.git && cd Prusa-Firmware-Buddy
 git am ../patches/portrait/*.patch          # + ../patches/rot90/*.patch pro verzi na šířku
 python utils/build.py --preset mini --build-type release --bootloader yes \
-  --version-suffix=+17111 --version-suffix-short=+17111 \
+  --version-suffix=+17111.buzaR1-400 --version-suffix-short=+17111 \
   -DBUZA_XY_MOTOR_STEPS:STRING=200          # nebo 400; rot90: + -DBUZA_ROT90:BOOL=ON
 ```
 
