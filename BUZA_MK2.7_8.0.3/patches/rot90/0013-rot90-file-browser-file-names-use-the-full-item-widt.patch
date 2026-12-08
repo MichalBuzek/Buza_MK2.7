@@ -1,4 +1,4 @@
-From 604e7c2b16988caa95c32b1b423cf54ea7a653f1 Mon Sep 17 00:00:00 2001
+From 50278e4e786a5dda3d597714e3739d986c3335c1 Mon Sep 17 00:00:00 2001
 From: Michal <buzek@techie.com>
 Date: Thu, 3 Dec 2026 00:46:39 +0100
 Subject: [PATCH 13/15] rot90: file browser - file names use the full item

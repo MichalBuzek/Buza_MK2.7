@@ -1,11 +1,11 @@
 # Buza MK2.7 – firmware 8.0.3
 
-Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze: `8.0.3+17111.buzaR1-400` = oficiální Prusa verze + číslo Prusa buildu, za tím naše označení:
+Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze: `8.0.3+17111.buzaR2-400` = oficiální Prusa verze + číslo Prusa buildu, za tím naše označení:
 `buza` = displej na výšku, `buzaR` = na šířku (rot90), číslo = naše verze, `-200`/`-400` = X/Y motory.
 
 ## Soubory
-- `BUZA_MK27_8.0.3_buza1-200.bbf` / `buza1-400.bbf` – displej na výšku, X/Y motory 1,8° / 0,9°
-- `BUZA_MK27_8.0.3_buzaR1-200.bbf` / `buzaR1-400.bbf` – displej na šířku (320×240), experimentální
+- `BUZA_MK27_8.0.3_buza2-200.bbf` / `buza2-400.bbf` – displej na výšku, X/Y motory 1,8° / 0,9°
+- `BUZA_MK27_8.0.3_buzaR2-200.bbf` / `buzaR2-400.bbf` – displej na šířku (320×240), experimentální
 - `Configuration_MINI.h`, `Configuration_MINI_adv.h` – konfigurace Marlinu
 - `patches/portrait/` – změny proti čistému Prusa v8.0.3
 - `patches/rot90/` – displej na šířku, aplikuje se navíc na portrait
@@ -16,6 +16,7 @@ Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze
 - Crash detection defaultně vypnutá, nižší XY limity pro 400-krok motory
 - Od Kernyho (6.6.0): ikony hlavního menu, logo BUZA MK2.7, Pepa, experimentální menu v Nastavení → Hardware (kroky/směry/proudy X Y Z E, délka Z), žádný BSOD při prázdném OTP (bez sériového čísla)
 - Přepínač **Ignore Calibration** (Nastavení → Hardware, defaultně vypnutý) – bez průvodce kalibrací a varování o neprovedeném selftestu
+- G-cody pro MK3.5/MK3.5S se berou jako kompatibilní (pro Connect zůstává tiskárna MINI); ve sliceru přidat náhledy 16x16, 220x124, 240x240 QOI
 - Hlavička domovské obrazovky „BUZA MK2.7“ místo „PRUSA MINI“
 - ROT90: rozvržení všech hlavních obrazovek na šířku, kontrola displeje přijímá MADCTL readback otočeného panelu (měřeno přes ST-Link) – nebliká; klávesnice 6×3, celé názvy souborů a položek Sensor Info
 
@@ -24,7 +25,7 @@ Postaveno na Prusa-Firmware-Buddy **v8.0.3** (MINI Buddy deska, MK3 rám). Verze
 git clone --depth 1 --branch v8.0.3 https://github.com/prusa3d/Prusa-Firmware-Buddy.git && cd Prusa-Firmware-Buddy
 git am ../patches/portrait/*.patch          # + ../patches/rot90/*.patch pro verzi na šířku
 python utils/build.py --preset mini --build-type release --bootloader yes \
-  --version-suffix=+17111.buzaR1-400 --version-suffix-short=+17111 \
+  --version-suffix=+17111.buzaR2-400 --version-suffix-short=+17111 \
   -DBUZA_XY_MOTOR_STEPS:STRING=200          # nebo 400; rot90: + -DBUZA_ROT90:BOOL=ON
 ```
 
