@@ -14,7 +14,20 @@ An upgrade project enabling you to run Prusa MINI's Buddy board control electron
 
 ---
 
-## 💾 Firmware 8.0.3 (newest)
+## 🧪 Firmware 9.2.0 (testing – not yet verified on a printer)
+
+Folder [`BUZA_MK2.7_9.2.0/`](BUZA_MK2.7_9.2.0/) – based on official Prusa-Firmware-Buddy v9.2.0 for MINI:
+
+* `BUZA_MK27_9.2.0_buza<N>-200/400.bbf` – standard (portrait) display, 200/400-step X/Y motors
+* `BUZA_MK27_9.2.0_buzaR<N>-200/400.bbf` – experimental landscape (ROT90) display
+* Everything from 8.0.3 buza3 plus: X/Y printer size 100–600 mm (Settings → Hardware → Experimental) driving
+  travel limits, homing, bed mesh, probe range, parking, selftest and first layer calibration; ROT90 splash logo
+* [`patches/portrait/`](BUZA_MK2.7_9.2.0/patches/portrait/), [`patches/rot90/`](BUZA_MK2.7_9.2.0/patches/rot90/) – changes against clean Prusa v9.2.0
+* Details, build steps and after-flash checks in [`BUZA_MK2.7_9.2.0/README.md`](BUZA_MK2.7_9.2.0/README.md)
+
+---
+
+## 💾 Firmware 8.0.3 (newest stable)
 
 Folder [`BUZA_MK2.7_8.0.3/`](BUZA_MK2.7_8.0.3/) – based on official Prusa-Firmware-Buddy v8.0.3 for MINI:
 
