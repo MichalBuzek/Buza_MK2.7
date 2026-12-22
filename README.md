@@ -14,6 +14,15 @@ An upgrade project enabling you to run Prusa MINI's Buddy board control electron
 
 ---
 
+## 🚧 Coming next: Firmware 9.2.0 (work in progress)
+
+<p align="center"><a href="images/mk27_fw_9.2.0_wip.jpg"><img src="images/mk27_fw_9.2.0_wip.jpg" width="60%" alt="Buza MK2.7 boot screen of the firmware 9.2.0 in development, landscape display"></a></p>
+
+A build of 9.2.0 already boots on a Buza MK2.7 (photo). It is still being worked on and not released yet; the
+release **9.2.0buzaR3** is getting close. Until then use 8.0.3 below.
+
+---
+
 ## 💾 Firmware 8.0.3 (newest)
 
 Folder [`BUZA_MK2.7_8.0.3/`](BUZA_MK2.7_8.0.3/) – based on official Prusa-Firmware-Buddy v8.0.3 for MINI:
